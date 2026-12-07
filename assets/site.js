@@ -11,6 +11,12 @@
     display: "(73) 98865-9878",
     tel: "+5573988659878"
   };
+  // Páginas de cliente podem sobrescrever o contato antes de carregar este arquivo.
+  if (window.SITE_CONTACT) {
+    if (window.SITE_CONTACT.phone) CONTACT.phone = String(window.SITE_CONTACT.phone);
+    if (window.SITE_CONTACT.display) CONTACT.display = String(window.SITE_CONTACT.display);
+    if (window.SITE_CONTACT.tel) CONTACT.tel = String(window.SITE_CONTACT.tel);
+  }
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
   var mobile = window.matchMedia("(max-width: 960px)");

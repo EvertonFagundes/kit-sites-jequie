@@ -527,4 +527,5 @@ input,select,textarea{font:inherit;color:inherit}
   .site-header,.wa,.demo-band,.nav-toggle{display:none !important}
   body{color:#000;background:#fff}
   .section{padding:24px 0}
+  .js .reveal,.reveal{opacity:1 !important;transform:none !important}
 }
